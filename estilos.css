@@ -1,0 +1,623 @@
+/* ================================
+   CONFIGURACIÓN GENERAL
+================================ */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    background:
+        linear-gradient(
+            135deg,
+            #080b18,
+            #10162d,
+            #172554
+        );
+
+    color: #ffffff;
+
+    min-height: 100vh;
+}
+
+
+/* ================================
+   HEADER
+================================ */
+
+header {
+    height: 75px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 0 40px;
+
+    background: rgba(5, 8, 22, 0.95);
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 100;
+}
+
+
+.logo {
+    font-size: 22px;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+}
+
+
+nav {
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+}
+
+
+nav a {
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-weight: 600;
+}
+
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+
+/* ================================
+   BOTONES
+================================ */
+
+button {
+    border: none;
+
+    cursor: pointer;
+
+    font-weight: 600;
+
+    border-radius: 10px;
+
+    padding: 11px 18px;
+
+    transition: all 0.2s ease;
+}
+
+
+button:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 20px
+        rgba(0, 0, 0, 0.3);
+}
+
+
+.btn-primary {
+    background:
+        linear-gradient(
+            135deg,
+            #2563eb,
+            #7c3aed
+        );
+
+    color: white;
+}
+
+
+.btn-secondary {
+    background: #374151;
+
+    color: white;
+}
+
+
+.btn-edit {
+    background: #2563eb;
+
+    color: white;
+
+    margin: 3px;
+}
+
+
+.btn-delete {
+    background: #dc2626;
+
+    color: white;
+
+    margin: 3px;
+}
+
+
+.btn-logout {
+    background: #ef4444;
+
+    color: white;
+}
+
+
+/* ================================
+   DASHBOARD
+================================ */
+
+.dashboard {
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 80px 30px;
+}
+
+
+.welcome {
+    text-align: center;
+
+    margin-bottom: 60px;
+}
+
+
+.welcome h1 {
+    font-size: 48px;
+
+    margin-bottom: 15px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #60a5fa,
+            #a78bfa
+        );
+
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+}
+
+
+.welcome p {
+    color: #cbd5e1;
+
+    font-size: 18px;
+}
+
+
+/* ================================
+   CARDS
+================================ */
+
+.cards {
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(
+                300px,
+                1fr
+            )
+        );
+
+    gap: 30px;
+}
+
+
+.card {
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.08
+        );
+
+    backdrop-filter:
+        blur(15px);
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            0.1
+        );
+
+    padding: 40px;
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+.card:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 20px 50px
+        rgba(
+            0,
+            0,
+            0,
+            0.35
+        );
+}
+
+
+.card-icon {
+    font-size: 70px;
+
+    margin-bottom: 20px;
+}
+
+
+.card h2 {
+    margin-bottom: 15px;
+}
+
+
+.card p {
+    color: #cbd5e1;
+
+    margin-bottom: 25px;
+}
+
+
+/* ================================
+   CONTENIDO
+================================ */
+
+.content {
+    max-width: 1400px;
+
+    margin: auto;
+
+    padding: 50px 30px;
+}
+
+
+.page-header {
+    display: flex;
+
+    justify-content:
+        space-between;
+
+    align-items: center;
+
+    margin-bottom: 30px;
+}
+
+
+.page-header p {
+    color: #cbd5e1;
+
+    margin-top: 8px;
+}
+
+
+/* ================================
+   FORMULARIOS
+================================ */
+
+.form-card {
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.08
+        );
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    margin-bottom: 30px;
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            0.1
+        );
+}
+
+
+.form-card input,
+.form-card textarea,
+.form-card select {
+    width: 100%;
+
+    padding: 14px;
+
+    margin: 8px 0 20px;
+
+    background: #111827;
+
+    color: white;
+
+    border:
+        1px solid
+        #374151;
+
+    border-radius: 10px;
+}
+
+
+.form-card textarea {
+    min-height: 100px;
+}
+
+
+.form-buttons {
+    display: flex;
+
+    gap: 10px;
+}
+
+
+.hidden {
+    display: none;
+}
+
+
+/* ================================
+   TABLA
+================================ */
+
+.table-container {
+    overflow-x: auto;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.06
+        );
+
+    border-radius: 20px;
+
+    padding: 20px;
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            0.1
+        );
+}
+
+
+table {
+    width: 100%;
+
+    border-collapse: collapse;
+}
+
+
+th {
+    background:
+        rgba(
+            37,
+            99,
+            235,
+            0.5
+        );
+
+    padding: 16px;
+
+    text-align: left;
+}
+
+
+td {
+    padding: 15px;
+
+    border-bottom:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            0.08
+        );
+}
+
+
+tr:hover {
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.05
+        );
+}
+
+
+/* ================================
+   LOGIN
+================================ */
+
+.login-body {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    min-height: 100vh;
+}
+
+
+.login-container {
+    width: 420px;
+
+    max-width: 90%;
+
+    padding: 45px;
+
+    border-radius: 25px;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.08
+        );
+
+    backdrop-filter:
+        blur(20px);
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            0.15
+        );
+
+    box-shadow:
+        0 25px 70px
+        rgba(
+            0,
+            0,
+            0,
+            0.5
+        );
+}
+
+
+.robot-icon {
+    font-size: 80px;
+
+    text-align: center;
+
+    margin-bottom: 15px;
+}
+
+
+.login-container h1 {
+    text-align: center;
+}
+
+
+.login-subtitle {
+    text-align: center;
+
+    color: #cbd5e1;
+
+    margin: 10px 0 30px;
+}
+
+
+.login-container label {
+    display: block;
+
+    margin-top: 15px;
+}
+
+
+.login-container input {
+    width: 100%;
+
+    padding: 15px;
+
+    margin-top: 8px;
+
+    background: #111827;
+
+    color: white;
+
+    border:
+        1px solid
+        #374151;
+
+    border-radius: 10px;
+}
+
+
+.login-container .btn-primary {
+    width: 100%;
+
+    margin-top: 25px;
+}
+
+
+.login-info {
+    text-align: center;
+
+    color: #94a3b8;
+
+    margin-top: 25px;
+}
+
+
+#loginMensaje {
+    text-align: center;
+
+    margin-top: 15px;
+}
+
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 700px) {
+
+    header {
+        padding: 0 15px;
+    }
+
+
+    nav a {
+        display: none;
+    }
+
+
+    .page-header {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 20px;
+    }
+
+
+    .welcome h1 {
+        font-size: 32px;
+    }
+
+}

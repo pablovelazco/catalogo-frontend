@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Categorías</title>
+
+    <link rel="stylesheet"
+          href="estilos.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        🤖 SISTEMA DE GESTION DE CATALOGO COMERCIAL
+    </div>
+
+    <nav>
+
+        <a href="index.html">
+            Inicio
+        </a>
+
+        <a href="categorias.html">
+            Categorías
+        </a>
+
+        <a href="productos.html">
+            Productos
+        </a>
+
+        <button onclick="cerrarSesion()"
+                class="btn-logout">
+
+            Salir
+
+        </button>
+
+    </nav>
+
+</header>
+
+
+<main class="content">
+
+    <div class="page-header">
+
+        <div>
+
+            <h1>
+                📂 Categorías
+            </h1>
+
+            <p>
+                Administra las categorías de tu tienda.
+            </p>
+
+        </div>
+
+        <button
+            onclick="mostrarFormularioCategoria()"
+            class="btn-primary">
+
+            + Nueva categoría
+
+        </button>
+
+    </div>
+
+
+    <div id="formCategoria"
+         class="form-card hidden">
+
+        <h2 id="tituloFormCategoria">
+            Nueva categoría
+        </h2>
+
+
+        <input type="hidden"
+               id="categoriaId">
+
+
+        <label>
+            Nombre
+        </label>
+
+        <input
+            type="text"
+            id="categoriaNombre"
+            placeholder="Nombre de la categoría">
+
+
+        <label>
+            Descripción
+        </label>
+
+        <textarea
+            id="categoriaDescripcion"
+            placeholder="Descripción de la categoría">
+        </textarea>
+
+
+        <div class="form-buttons">
+
+            <button
+                onclick="guardarCategoria()"
+                class="btn-primary">
+
+                Guardar
+
+            </button>
+
+
+            <button
+                onclick="cancelarCategoria()"
+                class="btn-secondary">
+
+                Cancelar
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <div id="mensajeCategoria"></div>
+
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>ID</th>
+
+                    <th>Nombre</th>
+
+                    <th>Descripción</th>
+
+                    <th>Acciones</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="tablaCategorias">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</main>
+
+
+<script src="script.js"></script>
+
+<script>
+
+    cargarCategorias();
+
+</script>
+
+</body>
+
+</html>

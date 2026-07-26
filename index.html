@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Catálogo AI</title>
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        🤖 SISTEMA DE GESTION DE CATALOGO COMERCIAL
+    </div>
+
+    <button class="btn-logout" onclick="cerrarSesion()">
+        Cerrar sesión
+    </button>
+</header>
+
+<main class="dashboard">
+
+    <section class="welcome">
+        <h1>Bienvenido al sistema</h1>
+        <p>Administra fácilmente tus categorías y productos.</p>
+    </section>
+
+    <section class="cards">
+
+        <div class="card">
+            <div class="card-icon">📁</div>
+
+            <h2>Categorías</h2>
+
+            <p>
+                Gestiona las categorías de la tienda.
+            </p>
+
+            <button class="btn-primary"
+                    onclick="location.href='categorias.html'">
+                Administrar categorías
+            </button>
+        </div>
+
+
+        <div class="card">
+            <div class="card-icon">📦</div>
+
+            <h2>Productos</h2>
+
+            <p>
+                Gestiona todos los productos de la tienda.
+            </p>
+
+            <button class="btn-primary"
+                    onclick="location.href='productos.html'">
+                Administrar productos
+            </button>
+        </div>
+
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
